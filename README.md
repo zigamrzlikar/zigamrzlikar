@@ -18,16 +18,16 @@ I spent a few days of my holiday catching up on side projects. For most of them 
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [Wurstcase](https://github.com/zigamrzlikar/wurstcase) | Ranks ideas, bugs and user requests across projects. | Live · Open source |
-| [The Boring Middle](https://plan.boring-middle.com) | The 12-week planner we use in our accountability groups. | Live |
-| [AuraAI](https://chatwithaura.com) | A chat app with characters who remember past conversations. | Live |
-| [zigamrzlikar.com](https://zigamrzlikar.com) | My personal site. I’m turning the homepage into a city. | Live |
-| [Workbench](https://www.boring-middle.com/workbench) | Post an idea and find people who want to help build it. | Live |
-| Shepet | Groups recurring feedback and shows you the original comments. | Private testing |
-| Mosaic | A marketplace where brands hire creators to make videos. | In development |
-| Vega | Research, scripts and storyboards for YouTube videos. | In development |
-| Dayfolk | A personal team of AI assistants for money, planning and focus. | In development |
-| Wondergrid | Electronics kits for kids to build with their parents. | Talking to educational staff |
+| [Wurstcase](https://github.com/zigamrzlikar/wurstcase) | Ranks ideas, bugs and user requests across projects. | ![Live · Open source](https://img.shields.io/badge/Live%20%C2%B7%20Open%20source-18794E?style=flat) |
+| [The Boring Middle](https://plan.boring-middle.com) | The 12-week planner we use in our accountability groups. | ![Live](https://img.shields.io/badge/Live-18794E?style=flat) |
+| [AuraAI](https://chatwithaura.com) | A chat app with characters who remember past conversations. | ![Live](https://img.shields.io/badge/Live-18794E?style=flat) |
+| [zigamrzlikar.com](https://zigamrzlikar.com) | My personal site. I’m turning the homepage into a city. | ![Live](https://img.shields.io/badge/Live-18794E?style=flat) |
+| [Workbench](https://www.boring-middle.com/workbench) | Post an idea and find people who want to help build it. | ![Live](https://img.shields.io/badge/Live-18794E?style=flat) |
+| Shepet | Groups recurring feedback and shows you the original comments. | ![Private testing](https://img.shields.io/badge/Private%20testing-7746AF?style=flat) |
+| Mosaic | A marketplace where brands hire creators to make videos. | ![In development](https://img.shields.io/badge/In%20development-2463AF?style=flat) |
+| Vega | Research, scripts and storyboards for YouTube videos. | ![In development](https://img.shields.io/badge/In%20development-2463AF?style=flat) |
+| Dayfolk | A personal team of AI assistants for money, planning and focus. | ![In development](https://img.shields.io/badge/In%20development-2463AF?style=flat) |
+| Wondergrid | Electronics kits for kids to build with their parents. | ![Talking to educational staff](https://img.shields.io/badge/Talking%20to%20educational%20staff-965411?style=flat) |
 
 *Project statuses as of 29 December 2026.*
 
